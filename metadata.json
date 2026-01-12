@@ -1,0 +1,8 @@
+{
+  "name": "Veloce - AI Video Auto-Pilot",
+  "description": "An advanced dashboard for automated AI video generation and scheduled social media posting using Google Veo. Design campaigns, automate prompts, and simulate high-engagement social feeds.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
